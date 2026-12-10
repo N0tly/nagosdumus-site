@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  font-family:
+    Comic Sans MS,
+    Comic Sans;
+  color: white;
+  background-image: url("stars.gif");
+}
+
+.title {
+  font-size: clamp(32px, 11vw, 100px);
+  margin: 0;
+}
+
+.quote {
+  margin-top: 0px;
+  font-size: 16px;
+}
+
+p {
+  margin-top: 8px;
+  font-size: clamp(14px, 2.5vw, 24px);
+}
